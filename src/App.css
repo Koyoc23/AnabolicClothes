@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  background-color: #121212;
+  color: #eaeaea;
+}
+
+.catalogo-container {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.catalogo-titulo {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.grid-productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+/* ==============================
+   FILTROS DE CATEGORÍA
+   ============================== */
+.filtros-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+  /* Si abren en celular, los botones bajan a la siguiente línea sin apretarse */
+}
+
+.btn-filtro {
+  background-color: transparent;
+  color: #eaeaea;
+  border: 1px solid #d4af37;
+  /* Borde dorado */
+  padding: 8px 24px;
+  border-radius: 25px;
+  /* Botones estilo "píldora" */
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.btn-filtro:hover {
+  background-color: rgba(212, 175, 55, 0.1);
+  /* Destello dorado al pasar el mouse */
+}
+
+/* Esta clase se activa mágicamente con el JavaScript cuando le das clic */
+.btn-filtro.activo {
+  background-color: #d4af37;
+  color: #111;
+  font-weight: bold;
+}
