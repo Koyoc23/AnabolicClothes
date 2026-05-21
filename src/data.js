@@ -5,8 +5,8 @@ export const productos = [
         precio: "$15,000 MXN",
         imagenes: [
             "/img/anillo-diamante.jpg",
-            "/img/akoz.png",
-            "/img/akoz1.1.png"
+            "/img/anillo-oro-2.jpg",
+            "/img/anillo-oro-3.jpg"
         ],
         categoria: "Anillos"
     },
