@@ -7,7 +7,7 @@ import './ProductCard.css';
 
 const ProductCard = ({ producto, enviarWhatsApp }) => {
 
-    // 🛡️ PROGRAMACIÓN DEFENSIVA: 
+    // PROGRAMACIÓN DEFENSIVA: 
     // Le decimos: "Si el producto tiene la lista de 'imagenes', úsala. 
     // Si no la tiene, agarra su 'imagen' vieja y métela dentro de una lista temporal para que el código no explote".
     const listaDeFotos = producto.imagenes ? producto.imagenes : [producto.imagen];
@@ -29,6 +29,7 @@ const ProductCard = ({ producto, enviarWhatsApp }) => {
                             src={foto}
                             alt={`${producto.nombre} - vista ${index + 1}`}
                             onClick={() => enviarWhatsApp(producto.nombre)}
+                            loading='lazy'
                         />
                     </SwiperSlide>
                 ))}
