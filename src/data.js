@@ -1,180 +1,411 @@
 export const productos = [
     {
         id: 1,
-        nombre: "Anillo de Compromiso Diamante",
-        precio: "$15,000 MXN",
+        nombre: "Conjunto Adidas",
+        precio: "$750 MXN",
         imagenes: [
-            "/img/anillo-diamante.jpg",
-            "/img/anillo-oro-2.jpg",
-            "/img/anillo-oro-3.jpg"
+            "/ropa/adidas negro.jpg",
+        
         ],
-        categoria: "Anillos"
+        categoria: "Mujeres"
     },
     {
         id: 2,
-        nombre: "Anillo de Oro de 18K",
-        precio: "$3,500 MXN",
+        nombre: "Conjunto Adidas",
+        precio: "$750 MXN",
         imagenes: [
-            "/img/anillo-oro-2.jpg",
-            "/img/anillo-oro-5.jpg",
-            "/img/anillo-oro-6.jpg"
+            "/ropa/adidas rojo.jpg"
         ],
-        categoria: "Anillos"
+        categoria: "Mujeres"
     },
     {
         id: 3,
-        nombre: "Anillo de Oro 14K",
-        precio: "$8,900 MXN",
+        nombre: "Alo negro",
+        precio: "$730 MXN",
         imagenes: [
-            "/img/anillo-oro-3.jpg",
-            "/img/anillo-oro-3.jpg",
-            "/img/anillo-oro-5.jpg"
+            "/ropa/alo negro.jpg",
+            "/ropa/alo negro2.jpg",
+            
         ],
-        categoria: "Anillos"
+        categoria: "Mujeres"
     },
     {
         id: 4,
-        nombre: "Anillo de Oro 12K",
-        precio: "$12,300 MXN",
+        nombre: "Playera Compresion",
+        precio: "$350 MXN",
         imagenes: [
-            "/img/anillo-oro-4.jpg",
-            "/img/anillo-oro-6.jpg",
-            "/img/anillo-oro-8.jpg"
+            "/ropa/batman compress blanca.jpg",
+            
         ],
-        categoria: "Anillos"
+        categoria: "Hombres"
     },
     {
         id: 5,
-        nombre: "Anillo de Oro 18K",
-        precio: "$25,300 MXN",
+        nombre: "Pants Cargo",
+        precio: "$600 MXN",
         imagenes: [
-            "/img/anillo-oro-5.jpg",
-            "/img/anillo-oro-2.jpg",
-            "/img/anillo-oro-3.jpg"
+            "/ropa/cargo breath.jpg",
+            
         ],
-        categoria: "Anillos"
+        categoria: ["Hombres",]
     },
     {
         id: 6,
-        nombre: "Anillo de Oro 14K",
-        precio: "$9,300 MXN",
+        nombre: "Playera Compresion",
+        precio: "$350 MXN",
         imagenes: [
-            "/img/anillo-oro-6.jpg",
-            "/img/anillo-oro-4.jpg",
-            "/img/anillo-oro-5.jpg"
+            "/ropa/compress azul yla.jpg",
+            
         ],
-        categoria: "Anillos"
+        categoria: "Hombres"
     },
     {
         id: 7,
-        nombre: "Anillo de Oro 10K",
-        precio: "$11,300 MXN",
+        nombre: "Playera Compresion",
+        precio: "$350 MXN",
         imagenes: [
-            "/img/anillo-oro-7.jpg",
-            "/img/anillo-oro-5.jpg",
-            "/img/anillo-oro-3.jpg"
+            "/ropa/compress azul.jpg",
+            
         ],
-        categoria: "Anillos"
+        categoria: "Hombres"
     },
     {
         id: 8,
-        nombre: "Anillo de Oro 24K",
-        precio: "$12,300 MXN",
+        nombre: "Playera Compresion",
+        precio: "$350 MXN",
         imagenes: [
-            "/img/anillo-oro-8.jpg",
-            "/img/anillo-oro-2.jpg",
-            "/img/anillo-oro-3.jpg"
+            "/ropa/compress blanca gymshark.jpg",
+            
         ],
-        categoria: "Anillos"
+        categoria: "Hombres"
     },
     {
         id: 9,
-        nombre: "Arete Oro 14K",
-        precio: "$8,300 MXN",
+        nombre: "Playera Compresion",
+        precio: "$350 MXN",
         imagenes: [
-            "/img/aretes-2.jpg",
-            "/img/aretes-4.jpg",
-            "/img/aretes-3.jpg"
+            "/ropa/compress blanca yla.jpg",
+            
         ],
-        categoria: "Aretes"
+        categoria: "Hombres"
     },
     {
         id: 10,
-        nombre: "Aretes de Oro 18K",
-        precio: "$9,300 MXN",
+        nombre: "Plauyera Compresion",
+        precio: "$350 MXN",
         imagenes: [
-            "/img/aretes-3.jpg",
-            "/img/aretes-2.jpg",
-            "/img/aretes-4.jpg"
+            "/ropa/compress negra gymshark.jpg",
+            
         ],
-        categoria: "Aretes"
+        categoria: "Hombres"
     },
     {
         id: 11,
-        nombre: "Aretes de Oro 24K",
-        precio: "$23,300 MXN",
+        nombre: "Playera Compresion",
+        precio: "$350 MXN",
         imagenes: [
-            "/img/aretes-4.jpg",
-            "/img/aretes-2.jpg",
-            "/img/aretes-3.jpg"
+            "/ropa/compress negra nike.jpg",
+            
         ],
-        categoria: "Aretes"
+        categoria: "Hombres"
     },
     {
         id: 12,
-        nombre: "Aretes de Oro 8k",
-        precio: "$12,300 MXN",
+        nombre: "Playera Compresion",
+        precio: "$350 MXN",
         imagenes: [
-            "/img/aretes-oro-1.jpg",
-            "/img/aretes-oro-5.jpg",
-            "/img/aretes-oro-1.jpg"
+            "/ropa/Compress roja.jpg",
+            
         ],
-        categoria: "Aretes"
+        categoria: "Hombres"
     },
     {
         id: 13,
-        nombre: "Aretes de Oro 12K",
-        precio: "$8,300 MXN",
+        nombre: "Playera Compresion",
+        precio: "$350 MXN",
         imagenes: [
-            "/img/aretes-oro-5.jpg",
-            "/img/aretes-oro-5.jpg",
-            "/img/aretes-oro-5.jpg"
+            "/ropa/compress sin manga gym shark.jpg",
+            
         ],
-        categoria: "Aretes"
+        categoria: "Hombres"
     },
     {
         id: 14,
-        nombre: "Cadena de Oro 18K",
-        precio: "$25,300 MXN",
+        nombre: "Conjunto Alo",
+        precio: "$720 MXN",
         imagenes: [
-            "/img/cadena-oro-1.jpg",
-            "/img/cadena-oro-3.jpg",
-            "/img/cadena-oro-4.jpg"
+            "/ropa/conjunto alo azul.jpg",
+            
         ],
-        categoria: "Cadenas"
+        categoria: "Mujeres"
     },
     {
         id: 15,
-        nombre: "Cadena de Oro 12K",
-        precio: "$18,300 MXN",
+        nombre: "Conjunto Alo",
+        precio: "$720 MXN",
         imagenes: [
-            "/img/cadena-oro-2.jpg",
-            "/img/cadena-oro-3.jpg",
-            "/img/cadena-oro-4.jpg"
+            "/ropa/conjunto alo crema.jpg",
+            
         ],
-        categoria: "Cadenas"
+        categoria: "Mujeres"
     },
     {
         id: 16,
-        nombre: "Cadena de Oro 24K",
-        precio: "$55,300 MXN",
+        nombre: "Conjunto Alo",
+        precio: "$720 MXN",
         imagenes: [
-            "/img/cadena-oro-3.jpg",
-            "/img/cadena-oro-1.jpg",
-            "/img/cadena-oro-2.jpg"
+            "/ropa/conjunto alo marron.jpg",
+            
         ],
-        categoria: "Cadenas"
-    }
+        categoria: "Mujeres"
+    },
+    {
+        id: 17,
+        nombre: "Conjunto Alo",
+        precio: "$720 MXN",
+        imagenes: [
+            "/ropa/conjunto alo negro.jpg",
+            
+        ],
+        categoria: "Mujeres"
+    },
+     {
+        id: 18,
+        nombre: "Conjunto Alo",
+        precio: "$720 MXN",
+        imagenes: [
+            "/ropa/conunto alo crema2.jpg",
+            
+        ],
+        categoria: "Mujeres"
+    },
+     {
+        id: 19,
+        nombre: "Conjunto Dfyne",
+        precio: "$500 MXN",
+        imagenes: [
+            "/ropa/dfyne negro.jpg",
+            
+        ],
+        categoria: "Mujeres"
+    },
+    {
+        id: 20,
+        nombre: "Pants Dfyne",
+        precio: "$500 MXN",
+        imagenes: [
+            "/ropa/dfyne pants.jpg",
+            
+        ],
+        categoria: ["Mujeres", "Hombres",]
+    },
+    {
+        id: 21,
+        nombre: "Sudadera Dfyne",
+        precio: "$500 MXN",
+        imagenes: [
+            "/ropa/dfyne sudadera.jpg",
+            
+        ],
+        categoria: "Mujeres"
+    },
+    {
+        id: 22,
+        nombre: "GoldGym YoungLA",
+        precio: "$450 MXN",
+        imagenes: [
+            "/ropa/goldgym blanca.jpg",
+            
+        ],
+        categoria: "Hombres"
+    },
+    {
+        id: 23,
+        nombre: "Playera Compresion",
+        precio: "$350 MXN",
+        imagenes: [
+            "/ropa/goldgym compres.jpg",
+            
+        ],
+        categoria: "Hombres"
+    },
+    {
+        id: 24,
+        nombre: "GoldGym YoungLA",
+        precio: "$450 MXN",
+        imagenes: [
+            "/ropa/goldgym marron.jpg",
+            
+        ],
+        categoria: "Hombres"
+    },
+    {
+        id: 25,
+        nombre: "GoldGym YoungLA",
+        precio: "$450 MXN",
+        imagenes: [
+            "/ropa/goldgym roja.jpg",
+            
+        ],
+        categoria: "Hombres"
+    },
+    {
+        id: 26,
+        nombre: "Conjunto Gymshark",
+        precio: "$600 MXN",
+        imagenes: [
+            "/ropa/gymshark conjunto negro.jpg",
+            
+        ],
+        categoria: "Mujeres"
+    },
+    {
+        id: 27,
+        nombre: "Conjunto Gymshark",
+        precio: "$600 MXN",
+        imagenes: [
+            "/ropa/gymshark conjunto verde.jpg",
+            
+        ],
+        categoria: "Mujeres"
+    },
+    {
+        id: 28,
+        nombre: "Oversize Gymshark",
+        precio: "$550 MXN",
+        imagenes: [
+            "/ropa/gymshark over blanco.jpg",
+            
+        ],
+        categoria: "Hombres"
+    },
+    {
+        id: 29,
+        nombre: "Oversize Gymshark",
+        precio: "$550 MXN",
+        imagenes: [
+            "/ropa/gymshark over gris.jpg",
+            "/ropa/gymshark over gris2.jpg",
+            
+        ],
+        categoria: "Hombres"
+    },
+    {
+        id: 30,
+        nombre: "Oversize Gymshark",
+        precio: "$550 MXN",
+        imagenes: [
+            "/ropa/gymshark over negro.jpg",
+            "/ropa/gymshark over negro2.jpg",
+            
+        ],
+        categoria: "Hombres"
+    },
+     {
+        id: 31,
+        nombre: "Oversize Gymshark",
+        precio: "$550 MXN",
+        imagenes: [
+            "/ropa/gymshark over rojo.jpg",
+            
+            
+        ],
+        categoria: "Hombres"
+    },
+     {
+        id: 32,
+        nombre: "Jogger Gymshark",
+        precio: "$550 MXN",
+        imagenes: [
+            "/ropa/jogger gymshark gris.jpg",
+            
+            
+        ],
+        categoria: "Mujeres"
+    },
+    {
+        id: 33,
+        nombre: "Jogger Gymshark",
+        precio: "$550 MXN",
+        imagenes: [
+            "/ropa/jogger gymshark negro.jpg",
+            
+            
+        ],
+        categoria: "Mujeres"
+    },
+    {
+        id: 34,
+        nombre: "Pants BreathDivinity",
+        precio: "$600 MXN",
+        imagenes: [
+            "/ropa/pants breath.jpg",
+            
+            
+        ],
+        categoria: "Mujeres"
+    },
+    {
+        id: 35,
+        nombre: "Jogger YoungLA",
+        precio: "$600 MXN",
+        imagenes: [
+            "/ropa/pants youngla.jpg",
+            
+            
+        ],
+        categoria: "Mujeres"
+    },
+     {
+        id: 36,
+        nombre: "Jogger YoungLA",
+        precio: "$600 MXN",
+        imagenes: [
+            "/ropa/pants youngla2.jpg",
+            
+            
+        ],
+        categoria: "Mujeres"
+    },
+     {
+        id: 37,
+        nombre: "Oversize Gymshark",
+        precio: "$600 MXN",
+        imagenes: [
+            "/ropa/sulek over.jpg",
+            "/ropa/sulek over1.jpg",
+            
+            
+        ],
+        categoria: "Hombres"
+    },
+    {
+        id: 38,
+        nombre: "Oversize Gymshark",
+        precio: "$600 MXN",
+        imagenes: [
+            "/ropa/sulek oversize cafe.jpg",
+            "/ropa/sulek over cafe2.jpg",
+            
+            
+        ],
+        categoria: "Hombres"
+    },
+    {
+        id: 39,
+        nombre: "Oversize YoungLA",
+        precio: "$500 MXN",
+        imagenes: [
+            "/ropa/youngla gris.jpg",
+            "/ropa/youngla gris2.jpg",
+            
+            
+        ],
+        categoria: "Hombres"
+    },
+
+
+      
 ];
 
 

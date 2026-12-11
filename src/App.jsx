@@ -11,28 +11,32 @@ function App() {
 
   const numeroVendedor = "524741050849";
 
-  const enviarWhatsApp = (nombreProducto) => {
-    const mensaje = `Hola, estoy interesado en esta pieza: ${nombreProducto}. ¿Me podrías dar más información?`;
-    const url = `https://wa.me/${numeroVendedor}?text=${encodeURIComponent(mensaje)}`;
-    window.open(url, '_blank');
-  };
+  const enviarWhatsApp = (nombreProducto, nombreFoto) => {
+  const mensaje = `Hola, estoy interesado en esta prenda: ${nombreProducto} (Ref: ${nombreFoto}). ¿Me podrías dar más información?`;
+  const url = `https://wa.me/${numeroVendedor}?text=${encodeURIComponent(mensaje)}`;
+  window.open(url, '_blank');
+};
 
   // 3. LA LÓGICA DEL FILTRO: 
   // Si la categoría es 'Todas', muestra el inventario completo. 
   // Si no, crea una nueva lista solo con los que coincidan con la categoría elegida.
   const productosFiltrados = categoriaActiva === 'Todas'
-    ? productos
-    : productos.filter(producto => producto.categoria === categoriaActiva);
+  ? productos
+  : productos.filter((producto) =>
+      Array.isArray(producto.categoria)
+        ? producto.categoria.includes(categoriaActiva)
+        : producto.categoria === categoriaActiva
+    );
 
   return (
     <div>
       <Navbar />
       <div className="catalogo-container">
-        <h1 className="catalogo-titulo">Nuestras Piezas</h1>
+        <h1 className="catalogo-titulo">Piezas Disponibles</h1>
 
         {/* 4. LOS BOTONES DE FILTRO */}
         <div className="filtros-container">
-          {['Todas', 'Anillos', 'Cadenas', 'Aretes'].map((cat) => (
+          {['Todas', 'Hombres', 'Mujeres', ].map((cat) => (
             <button
               key={cat}
               // Si el botón coincide con la categoría activa, se "pinta" para resaltarlo

@@ -77,3 +77,78 @@
 .swiper-pagination-bullet-active {
     background-color: #d4af37 !important;
 }
+/* Cursor de lupa sobre las fotos del carrusel */
+.img-ampliable {
+  cursor: zoom-in;
+}
+
+/* Fondo oscuro en pantalla completa */
+.modal-zoom-fondo {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.9);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 20px;
+  overflow: auto;
+  animation: aparecerModal 0.2s ease;
+}
+
+/* Botón X en la esquina superior derecha */
+.modal-zoom-cerrar {
+  position: fixed;
+  top: 18px;
+  right: 22px;
+  background: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  border: none;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  font-size: 20px;
+  cursor: pointer;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease;
+}
+
+.modal-zoom-cerrar:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Imagen ampliada centrada */
+.modal-zoom-imagen {
+  max-width: 90vw;
+  max-height: 82vh;
+  object-fit: contain;
+  border-radius: 10px;
+  cursor: zoom-in;
+  transition: transform 0.25s ease;
+}
+
+/* Segundo nivel de zoom al tocar la imagen abierta */
+.modal-zoom-imagen.con-zoom {
+  transform: scale(1.65);
+  cursor: zoom-out;
+}
+
+.modal-zoom-ayuda {
+  margin-top: 14px;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.85rem;
+  pointer-events: none;
+}
+
+@keyframes aparecerModal {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
