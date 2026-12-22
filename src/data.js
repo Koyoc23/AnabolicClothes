@@ -91,20 +91,10 @@ export const productos = [
     },
     {
         id: 10,
-        nombre: "Plauyera Compresion",
-        precio: "$350 MXN",
-        imagenes: [
-            "/ropa/compress negra gymshark.jpg",
-            
-        ],
-        categoria: "Hombres"
-    },
-    {
-        id: 11,
         nombre: "Playera Compresion",
         precio: "$350 MXN",
         imagenes: [
-            "/ropa/compress negra nike.jpg",
+            "/ropa/compress negra gymshark.jpg",
             
         ],
         categoria: "Hombres"
@@ -250,16 +240,6 @@ export const productos = [
         categoria: "Hombres"
     },
     {
-        id: 26,
-        nombre: "Conjunto Gymshark",
-        precio: "$600 MXN",
-        imagenes: [
-            "/ropa/gymshark conjunto negro.jpg",
-            
-        ],
-        categoria: "Mujeres"
-    },
-    {
         id: 27,
         nombre: "Conjunto Gymshark",
         precio: "$600 MXN",
@@ -311,17 +291,6 @@ export const productos = [
             
         ],
         categoria: "Hombres"
-    },
-     {
-        id: 32,
-        nombre: "Jogger Gymshark",
-        precio: "$550 MXN",
-        imagenes: [
-            "/ropa/jogger gymshark gris.jpg",
-            
-            
-        ],
-        categoria: "Mujeres"
     },
     {
         id: 33,
